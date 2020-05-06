@@ -1,0 +1,2 @@
+Co-Op engaged in renting, leasing, or purchasing property for Co-Op organizations, as well as  Co Op Worker Owners, as qualifications determine. 
+The Building & Land Co-Op should also be engaged in Real Estate investment, and resale. Also the Maintenance and improvement of the existing building and land. This Co-Op will work closely with the Farming and Market Co-Op.
