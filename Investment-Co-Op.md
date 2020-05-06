@@ -1,0 +1,1 @@
+This Co Op seeks opportunities to invest in new companies, offering labor power, or currency.
