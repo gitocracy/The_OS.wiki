@@ -1,0 +1,1 @@
+ Co-Op engaged in Local, and National farming and production of Organic, Humane, Non GMO foods, and produce. Also engaged in the Natural manufacturing and production of natural remedies. 
