@@ -1,0 +1,3 @@
+The eCommerce Co-Op should be concerned with the development of Drop Ship or Manufactured goods, and services. This Co-Op will work with other Co-Ops to help them market their products online as well. All Co-Ops should work with the Public, as well as other Co-Ops, the Co-Op to Co-Op should be on approx a cost + 15 Basis.
+
+The eCommerce Co-Op will also offer eCommerce Data customization, and eCommerce management services for Small Businesses.
