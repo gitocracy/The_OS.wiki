@@ -1,0 +1,1 @@
+The SAAS Co-Op should work with other Co-Ops to develop and acquire various SAAS tools which may help the Federation, or which hold promise of Returns. This may include Freemium Services, or b2b apps.
