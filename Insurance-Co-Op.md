@@ -1,0 +1,1 @@
+This Co Op offers insurance to the individual Co Op organizations, as well as members.
