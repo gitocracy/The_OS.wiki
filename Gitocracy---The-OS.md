@@ -1,13 +1,13 @@
  The Gitocracy OS is to be the Hub of the Gitocracy Framework.
 All Framework workers will be required to utilize the Gitocracy OS for all company matters. The OS is to have a unified file system which is constantly syncing with all other Cooperative entities, including companies, or data streams. The Gitocracy should have a built in search system for all Gitocracy Labor opportunities, applicable to the logged in user. The authentication into the Gitocracy should be over secure SSH., without login access, and without Sudo use. 
 
-The Gitocracy framework will not be that unique as an Operating System it self, it can be based on a simple Linux Distribution, with some initially stripped down features. Each Company OS should be synced with the Central Repository for all changes. The System should be able to operate free from any webbrowser, OS to OS secure messaging should be possible.
+The Gitocracy framework will not be that unique as an Operating System it self, it can be based on a simple Linux Distribution, with some initially stripped down features. Each Company OS should be synced with the Central Repository for all changes. The System should be able to operate free from any web-browser, OS to OS secure messaging should be possible.
 
 Branching out from the OS are to be some of the following Files (All Co-Ops are Files in the OS & All Organizations are Co-Ops) :
 
 1. **Laborrency** Co-Op Productive Labor Based Currency. Merit based, & On Demand.
-2.   SAAS & SAAS Co-Op customization services. Network of Partiallt or wholly owned SAAS companies.
-3.   eXommerce Co-Op - Drop Ship eCommerce company offering worker owners special rates.
+2.   SAAS & SAAS Co-Op customization services. Network of Partially or wholly owned SAAS companies.
+3.   eCommerce Co-Op - Drop Ship eCommerce company offering worker owners special rates.
 4.   Data & Analytics Co-Op - Data Science Branch concerned with Producing Data, and assisting others.
 5.   Building & Land Co-Op
 6.   Security Co-Op
